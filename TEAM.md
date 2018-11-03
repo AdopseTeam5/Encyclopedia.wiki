@@ -1,1 +1,8 @@
-Welcome to the Encyclopedia wiki!
+Στυλλιανή Καρανικόλα ΑΜ154459 API PROGRAMMER
+Κεϊκογλου Ιωάννης ΑΜ154464 BACKEND PROGRAMMER
+Θεόδωρος Μπόνης ΑΜ134009 UX
+Κωσταντίνος Παπάζογλου ΑΜ134016 BACKEND PROGRAMMER
+Ραφαήλ Αριστείδου ΑΜ154419 BACKEND PROGRAMMER
+Έυαγγελία Μπουροπούλου ΑΜ154509 UX
+Βαγγέλης Ρωσσίδης
+Χρήστος Τάκος ΑΜ134022 API PROGRAMMER
