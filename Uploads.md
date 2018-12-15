@@ -5,4 +5,11 @@ https://drive.google.com/file/d/1vCU9lzfB9Nhe6Ztb7jCQeMlF9oRxR0PV/view?usp=shari
 ## arxiki
 https://drive.google.com/file/d/16bs6Y464ILIeKqtmTPqeiizVdCo5oTcb/view?usp=drivesdk
 
-https://drive.google.com/folderview?id=1RTHQRhf0RRnEBp9ALq6HTA0f44wD63qj
+##Teliko prosxedio arxikis
+https://drive.google.com/open?id=1Cng92Jc_e3PwLq92acsof3ZOzqrrAMb_
+##Login
+https://drive.google.com/open?id=1drw0PS2SbSrTI1JyCEcBMqvkJpYOcesd
+##Profil Xristi
+https://drive.google.com/open?id=1ONiuw_8AYZuh6X_lG-Ohjgj5hEaEjGzQ
+##Emfanisi arthrou
+https://drive.google.com/open?id=1E5bDBnQRseU5xKLIC0UOtgg_bVV3KGvJ
