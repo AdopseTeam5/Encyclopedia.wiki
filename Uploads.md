@@ -7,7 +7,7 @@ https://drive.google.com/file/d/16bs6Y464ILIeKqtmTPqeiizVdCo5oTcb/view?usp=drive
 
 
 ## Teliko prosxedio arxikis
-https://drive.google.com/open?id=1Cng92Jc_e3PwLq92acsof3ZOzqrrAMb_
+https://drive.google.com/open?id=1Cng92Jc_e3PwLq92acsof3ZOzqrrAMb
 
 ## Login
 https://drive.google.com/open?id=1drw0PS2SbSrTI1JyCEcBMqvkJpYOcesd
