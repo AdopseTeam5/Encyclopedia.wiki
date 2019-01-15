@@ -9,3 +9,7 @@ https://drive.google.com/open?id=1W_hFh9cMQvhP-tEukOf8T3o0xO2dHvvl
 
 https://drive.google.com/open?id=1f_uhiSLvZJo6vRwp-OmDIUQwg5Pg8_1S
 
+##Biografiko omadas
+
+https://drive.google.com/open?id=15Gz7hygqO3eJD9qG1fnU8C5dh78Ocscz
+
